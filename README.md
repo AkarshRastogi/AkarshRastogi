@@ -1,31 +1,33 @@
-# Hi there 👋
+# HI, I'M AKARSH RASTOGI 👋
 
-I'm Akarsh Rastogi.
+4th Year B.Tech Computer Science Student | Full Stack Developer
 
-## 🚀 About Me
+---
 
-- 🔭 I’m a 4th-year B.Tech Computer Science student.
-- 🌱 I’m currently exploring AI-powered coding IDEs.
-- 🤔 I’m looking for ideas for my next full-stack project.
+### 🚀 ABOUT ME
 
-## 🛠️ My Skills
+- 🎓 4th-year B.Tech Computer Science student.
+- 💡 Exploring AI-powered coding IDEs.
+- 💻 Looking for ideas for my next full-stack project.
 
-- JavaScript
-- Node.js
-- React
-- Vite
-- Python
-- TypeScript
-- Docker
-- Git
-- PostgreSQL
+---
 
-## 📫 Contact Me
+### 🛠️ LANGUAGES & TOOLS
 
-- LinkedIn: https://www.linkedin.com/in/akarsh17rastogi/
-- Twitter:
-- Email:
+![My Skills](https://skillicons.dev/icons?i=js,nodejs,react,vite,python,typescript,docker,git,postgresql)
 
-## 📊 My GitHub Stats
+---
+
+### 📊 GITHUB STATS
 
 ![Akarsh Rastogi's GitHub stats](https://github-readme-stats.vercel.app/api?username=AkarshRastogi&show_icons=true&theme=radical)
+
+---
+
+### 📫 LET’S CONNECT!
+
+- [LinkedIn](https://www.linkedin.com/in/akarsh17rastogi/)
+
+---
+
+✨ Building one commit at a time ✨
